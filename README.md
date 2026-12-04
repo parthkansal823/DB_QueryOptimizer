@@ -30,7 +30,6 @@ frontend).
 | [`docs/DATABASE_OPTIMIZATION.md`](docs/DATABASE_OPTIMIZATION.md) | Fixing the *database* rather than one query: correlated columns, server settings, index and table health |
 | [`docs/TECHNIQUES_BACKLOG.md`](docs/TECHNIQUES_BACKLOG.md) | The PostgreSQL manual read against this system — what was built from it, and what the move to PostgreSQL 18 unblocked. Nothing in it is blocked on the server any more |
 | [`famalies.txt`](famalies.txt) | Every hint family in the action space, with measured evidence that each one binds |
-| [`.claude/hooks/`](.claude/hooks/) | Ruff on every backend edit, the unit suite in the background, and a gate on `git commit` |
 
 > **Read `docs/WRITEUP.md` §2.4.0 before the numbers below.** The seed data in
 > `data/schema.sql` had a bug that gave every categorical column exactly one
@@ -575,7 +574,6 @@ learned-query-optimizer/
 │           ├── conformal.py      calibrated safety bound (out-of-bag conformal)
 │           └── learned.py        plan selection + forward-looking safety veto
 ├── frontend/                 React (Vite) + Recharts dashboard
-├── .claude/hooks/            ruff on edit, tests async, a gate on git commit
 └── docs/
     ├── ARCHITECTURE.md       how the whole system works — start here
     ├── DASHBOARD.md          how to read every panel
